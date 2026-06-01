@@ -1,0 +1,2144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nik-Nak Sweet Bakery | Luxury Custom Celebration Cakes</title>
+    <meta
+      name="description"
+      content="Creating unforgettable custom cakes for birthdays, weddings, baby showers, and special occasions. You Name It. We Bake It."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Animate on Scroll CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+    />
+
+    <style>
+      /* --- DESIGN SYSTEM & VARIABLES --- */
+      :root {
+        --primary-purple: #7a006c;
+        --soft-lavender: #d8b4f8;
+        --white: #ffffff;
+        --gold: #d4af37;
+        --dark-text: #2a1a26;
+        --light-bg: #fcf8ff;
+        --glass-bg: rgba(255, 255, 255, 0.75);
+        --glass-border: rgba(122, 0, 108, 0.1);
+        --font-serif: "Playfair Display", serif;
+        --font-sans: "Poppins", sans-serif;
+        --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      /* --- RESET & BASE STYLES --- */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: var(--font-sans);
+        background-color: var(--light-bg);
+        color: var(--dark-text);
+        overflow-x: hidden;
+        line-height: 1.6;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      section {
+        padding: 100px 5% biographies;
+        position: relative;
+      }
+
+      /* --- TYPOGRAPHY --- */
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--font-serif);
+        font-weight: 600;
+      }
+
+      .section-title {
+        text-align: center;
+        font-size: 2.8rem;
+        color: var(--primary-purple);
+        margin-bottom: 15px;
+        position: relative;
+      }
+
+      .section-title::after {
+        content: "♦";
+        display: block;
+        font-size: 1.2rem;
+        color: var(--gold);
+        margin-top: 5px;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        font-size: 1.1rem;
+        color: #665563;
+        max-width: 600px;
+        margin: 0 auto 60px auto;
+      }
+
+      /* --- BUTTONS --- */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 14px 32px;
+        font-family: var(--font-sans);
+        font-size: 0.95rem;
+        font-weight: 500;
+        text-decoration: none;
+        border-radius: 50px;
+        transition: var(--transition);
+        cursor: pointer;
+        letter-spacing: 0.5px;
+      }
+
+      .btn-primary {
+        background-color: var(--primary-purple);
+        color: var(--white);
+        border: 1px solid var(--primary-purple);
+      }
+
+      .btn-primary:hover {
+        background-color: transparent;
+        color: var(--primary-purple);
+        box-shadow: 0 8px 24px rgba(122, 0, 108, 0.2);
+        transform: translateY(-2px);
+      }
+
+      .btn-outline {
+        background-color: transparent;
+        color: var(--white);
+        border: 2px solid var(--white);
+      }
+
+      .btn-outline:hover {
+        background-color: var(--white);
+        color: var(--primary-purple);
+        transform: translateY(-2px);
+      }
+
+      .btn-gold {
+        background-color: var(--gold);
+        color: var(--white);
+        border: 1px solid var(--gold);
+      }
+
+      .btn-gold:hover {
+        background-color: transparent;
+        color: var(--gold);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(212, 175, 55, 0.3);
+      }
+
+      /* --- NAVIGATION --- */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        transition: var(--transition);
+        padding: 20px 5%;
+      }
+
+      header.scrolled {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        padding: 15px 5%;
+        box-shadow: 0 4px 30px rgba(122, 0, 108, 0.05);
+        border-bottom: 1px solid var(--glass-border);
+      }
+
+      .nav-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .logo {
+        font-family: var(--font-serif);
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--white);
+        text-decoration: none;
+        transition: var(--transition);
+      }
+
+      header.scrolled .logo {
+        color: var(--primary-purple);
+      }
+
+      .logo span {
+        color: var(--gold);
+      }
+
+      .nav-menu {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+      }
+
+      .nav-link {
+        text-decoration: none;
+        color: var(--white);
+        font-size: 0.95rem;
+        font-weight: 500;
+        transition: var(--transition);
+        position: relative;
+      }
+
+      header.scrolled .nav-link {
+        color: var(--dark-text);
+      }
+
+      header.scrolled .nav-link:hover,
+      .nav-link:hover {
+        color: var(--gold);
+      }
+
+      .hamburger {
+        display: none;
+        cursor: pointer;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        color: var(--white);
+      }
+
+      header.scrolled .hamburger {
+        color: var(--primary-purple);
+      }
+
+      /* --- HERO SECTION --- */
+      #home {
+        height: 100vh;
+        min-height: 700px;
+        background: linear-gradient(
+            rgba(42, 10, 38, 0.6),
+            rgba(42, 10, 38, 0.7)
+          ),
+          url("https://images.unsplash.com/photo-1535141192574-5d4897c13636?auto=format&fit=crop&w=1920&q=80")
+            center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: var(--white);
+        padding-top: 100px;
+      }
+
+      .hero-content {
+        max-width: 900px;
+        z-index: 2;
+      }
+
+      .hero-title {
+        font-size: 4.5rem;
+        line-height: 1.1;
+        margin-bottom: 20px;
+        letter-spacing: -1px;
+      }
+
+      .hero-title span {
+        color: var(--gold);
+        display: block;
+        font-size: 2.2rem;
+        font-family: var(--font-sans);
+        font-weight: 300;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+      }
+
+      .hero-subtitle {
+        font-size: 1.25rem;
+        font-weight: 300;
+        margin-bottom: 40px;
+        color: rgba(255, 255, 255, 0.9);
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      /* Floating decoration elements simulation */
+      .hero-decor {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        pointer-events: none;
+        overflow: hidden;
+        z-index: 1;
+      }
+
+      /* --- ABOUT US SECTION --- */
+      #about {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .about-image-wrapper {
+        position: relative;
+      }
+
+      .about-img {
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .about-badge {
+        position: absolute;
+        bottom: -30px;
+        right: -30px;
+        background: var(--white);
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 15px 30px rgba(122, 0, 108, 0.1);
+        border: 1px solid var(--soft-lavender);
+        text-align: center;
+      }
+
+      .about-badge h3 {
+        color: var(--primary-purple);
+        font-size: 2rem;
+      }
+
+      .about-content h2 {
+        font-size: 3rem;
+        color: var(--primary-purple);
+        margin-bottom: 25px;
+      }
+
+      .about-content p {
+        color: #554452;
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+      }
+
+      /* --- FEATURED CATEGORIES --- */
+      .categories-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 30px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .category-card {
+        background: var(--white);
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+        transition: var(--transition);
+        border: 1px solid rgba(122, 0, 108, 0.05);
+        position: relative;
+      }
+
+      .category-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(122, 0, 108, 0.08);
+      }
+
+      .category-img-container {
+        overflow: hidden;
+        height: 300px;
+        position: relative;
+      }
+
+      .category-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: var(--transition);
+      }
+
+      .category-card:hover .category-img {
+        transform: scale(1.1);
+      }
+
+      .category-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          to top,
+          rgba(122, 0, 108, 0.4),
+          transparent
+        );
+      }
+
+      .category-info {
+        padding: 30px;
+        text-align: center;
+      }
+
+      .category-info h3 {
+        color: var(--primary-purple);
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+      }
+
+      .category-info p {
+        color: #665563;
+        font-size: 0.95rem;
+      }
+
+      /* --- CAKE GALLERY --- */
+      .gallery-filters {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-bottom: 40px;
+        flex-wrap: wrap;
+      }
+
+      .filter-btn {
+        background: var(--white);
+        border: 1px solid var(--soft-lavender);
+        padding: 10px 24px;
+        border-radius: 30px;
+        cursor: pointer;
+        font-family: var(--font-sans);
+        font-size: 0.9rem;
+        transition: var(--transition);
+        color: var(--dark-text);
+      }
+
+      .filter-btn.active,
+      .filter-btn:hover {
+        background: var(--primary-purple);
+        color: var(--white);
+        border-color: var(--primary-purple);
+      }
+
+      .gallery-masonry {
+        columns: 4 300px;
+        column-gap: 20px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .gallery-item {
+        background: var(--white);
+        margin-bottom: 20px;
+        break-inside: avoid;
+        border-radius: 15px;
+        overflow: hidden;
+        position: relative;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.02);
+        cursor: pointer;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        transition: var(--transition);
+      }
+
+      .gallery-item-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(122, 0, 108, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: var(--transition);
+        backdrop-filter: blur(4px);
+      }
+
+      .gallery-item:hover .gallery-item-overlay {
+        opacity: 1;
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.05);
+      }
+
+      .gallery-icon {
+        color: var(--white);
+        font-size: 1.5rem;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        padding: 15px;
+        border-radius: 50%;
+        transition: var(--transition);
+      }
+
+      .gallery-icon:hover {
+        background: var(--white);
+        color: var(--primary-purple);
+      }
+
+      /* --- INFO & CUSTOM ORDER FORM --- */
+      .order-section-container {
+        display: grid;
+        grid-template-columns: 1fr 1.3fr;
+        gap: 50px;
+        max-width: 1400px;
+        margin: 0 auto;
+        align-items: start;
+      }
+
+      /* Glassmorphism Notice Card */
+      .notice-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(212, 175, 55, 0.3);
+        border-radius: 24px;
+        padding: 40px;
+        box-shadow: 0 20px 40px rgba(122, 0, 108, 0.03);
+        position: sticky;
+        top: 120px;
+      }
+
+      .notice-card h3 {
+        color: var(--primary-purple);
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .notice-card h3 i {
+        color: var(--gold);
+      }
+
+      .notice-card p {
+        margin-bottom: 20px;
+        color: #554452;
+      }
+
+      .notice-list {
+        list-style: none;
+      }
+
+      .notice-list li {
+        margin-bottom: 12px;
+        position: relative;
+        padding-left: 25px;
+        font-size: 0.95rem;
+        color: #554452;
+      }
+
+      .notice-list li::before {
+        content: "✓";
+        color: var(--gold);
+        position: absolute;
+        left: 0;
+        font-weight: bold;
+      }
+
+      /* Glassmorphism Form */
+      .form-container {
+        background: var(--white);
+        border-radius: 24px;
+        padding: 50px;
+        box-shadow: 0 20px 50px rgba(122, 0, 108, 0.05);
+        border: 1px solid var(--glass-border);
+      }
+
+      .order-form h3 {
+        color: var(--primary-purple);
+        font-size: 2rem;
+        margin-bottom: 30px;
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+      }
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .form-group.full-width {
+        grid-column: span 2;
+      }
+
+      .form-group label {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--dark-text);
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        padding: 14px 20px;
+        border: 1px solid rgba(122, 0, 108, 0.15);
+        background-color: var(--light-bg);
+        border-radius: 12px;
+        font-family: var(--font-sans);
+        font-size: 0.95rem;
+        transition: var(--transition);
+        color: var(--dark-text);
+      }
+
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: var(--primary-purple);
+        background-color: var(--white);
+        box-shadow: 0 0 0 4px rgba(216, 180, 248, 0.3);
+      }
+
+      .file-upload-wrapper {
+        position: relative;
+        border: 2px dashed rgba(122, 0, 108, 0.2);
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        background: var(--light-bg);
+        cursor: pointer;
+        transition: var(--transition);
+      }
+
+      .file-upload-wrapper:hover {
+        border-color: var(--primary-purple);
+        background: rgba(216, 180, 248, 0.1);
+      }
+
+      .file-upload-wrapper input[type="file"] {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        cursor: pointer;
+      }
+
+      /* --- WHY CHOOSE US --- */
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 30px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .feature-card {
+        background: var(--white);
+        padding: 40px 30px;
+        border-radius: 20px;
+        text-align: center;
+        border: 1px solid rgba(122, 0, 108, 0.03);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.01);
+        transition: var(--transition);
+      }
+
+      .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(122, 0, 108, 0.06);
+      }
+
+      .feature-icon-box {
+        width: 70px;
+        height: 70px;
+        background: rgba(216, 180, 248, 0.2);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 25px auto;
+        color: var(--primary-purple);
+        font-size: 1.6rem;
+        transition: var(--transition);
+      }
+
+      .feature-card:hover .feature-icon-box {
+        background: var(--primary-purple);
+        color: var(--white);
+      }
+
+      .feature-card h3 {
+        font-size: 1.25rem;
+        color: var(--dark-text);
+        margin-bottom: 12px;
+      }
+
+      .feature-card p {
+        color: #665563;
+        font-size: 0.9rem;
+      }
+
+      /* --- TESTIMONIALS --- */
+      .testimonials-container {
+        max-width: 800px;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      .testimonial-card {
+        background: var(--white);
+        padding: 50px;
+        border-radius: 24px;
+        text-align: center;
+        box-shadow: 0 15px 40px rgba(122, 0, 108, 0.04);
+        border: 1px solid var(--glass-border);
+        display: none;
+      }
+
+      .testimonial-card.active {
+        display: block;
+        animation: fadeIn 0.5s ease-in-out;
+      }
+
+      .stars {
+        color: var(--gold);
+        margin-bottom: 20px;
+        font-size: 1.1rem;
+      }
+
+      .testimonial-text {
+        font-family: var(--font-serif);
+        font-size: 1.5rem;
+        font-style: italic;
+        color: var(--primary-purple);
+        margin-bottom: 25px;
+        line-height: 1.4;
+      }
+
+      .testimonial-author {
+        font-weight: 600;
+        font-size: 1rem;
+        color: var(--dark-text);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .slider-dots {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 30px;
+      }
+
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--soft-lavender);
+        cursor: pointer;
+        transition: var(--transition);
+      }
+
+      .dot.active {
+        background: var(--primary-purple);
+        width: 25px;
+        border-radius: 10px;
+      }
+
+      /* --- FAQ SECTION --- */
+      .faq-container {
+        max-width: 800px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .faq-item {
+        background: var(--white);
+        border-radius: 14px;
+        border: 1px solid var(--glass-border);
+        overflow: hidden;
+        transition: var(--transition);
+      }
+
+      .faq-header {
+        padding: 22px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        user-select: none;
+      }
+
+      .faq-header h3 {
+        font-family: var(--font-sans);
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--primary-purple);
+      }
+
+      .faq-icon {
+        transition: var(--transition);
+        color: var(--gold);
+      }
+
+      .faq-content {
+        padding: 0 30px;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-out;
+        color: #554452;
+        font-size: 0.95rem;
+      }
+
+      .faq-item.open .faq-content {
+        padding-bottom: 22px;
+      }
+
+      .faq-item.open .faq-icon {
+        transform: rotate(180deg);
+      }
+
+      /* --- CONTACT SECTION --- */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 60px;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .contact-info-panel {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .contact-details {
+        margin-bottom: 40px;
+      }
+
+      .contact-method {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin-bottom: 25px;
+      }
+
+      .contact-icon {
+        width: 50px;
+        height: 50px;
+        background: var(--white);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary-purple);
+        box-shadow: 0 8px 20px rgba(122, 0, 108, 0.05);
+        font-size: 1.2rem;
+        border: 1px solid var(--glass-border);
+      }
+
+      .contact-method div p strong {
+        display: block;
+        font-size: 0.85rem;
+        color: #887785;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+
+      .contact-method div a,
+      .contact-method div p:last-child {
+        color: var(--dark-text);
+        text-decoration: none;
+        font-size: 1.05rem;
+        font-weight: 500;
+      }
+
+      .whatsapp-btn-large {
+        background-color: #25d366;
+        color: white;
+        border: none;
+        margin-top: 15px;
+      }
+
+      .whatsapp-btn-large:hover {
+        background-color: #20ba5a;
+        color: white;
+        box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+      }
+
+      /* --- FOOTER --- */
+      footer {
+        background-color: #2a0025;
+        color: var(--white);
+        padding: 80px 5% 30px 5%;
+        border-top: 4px solid var(--gold);
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 50px;
+        max-width: 1400px;
+        margin: 0 auto 50px auto;
+      }
+
+      .footer-brand h2 {
+        font-size: 2rem;
+        margin-bottom: 15px;
+      }
+
+      .footer-brand h2 span {
+        color: var(--gold);
+      }
+
+      .footer-brand p {
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 0.95rem;
+        max-width: 320px;
+        margin-bottom: 25px;
+      }
+
+      .footer-links h4,
+      .footer-socials h4 {
+        font-family: var(--font-sans);
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--gold);
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .footer-links ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .footer-links a {
+        color: rgba(255, 255, 255, 0.8);
+        text-decoration: none;
+        transition: var(--transition);
+        font-size: 0.95rem;
+      }
+
+      .footer-links a:hover {
+        color: var(--soft-lavender);
+        padding-left: 5px;
+      }
+
+      .social-icons {
+        display: flex;
+        gap: 15px;
+      }
+
+      .social-icon {
+        width: 45px;
+        height: 45px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--white);
+        text-decoration: none;
+        transition: var(--transition);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .social-icon:hover {
+        background: var(--gold);
+        color: #2a0025;
+        transform: translateY(-3px);
+      }
+
+      .footer-bottom {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        font-size: 0.9rem;
+        color: rgba(255, 255, 255, 0.5);
+      }
+
+      /* --- LIGHTBOX MODULE --- */
+      .lightbox {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(42, 10, 38, 0.95);
+        z-index: 2000;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .lightbox.active {
+        display: flex;
+        opacity: 1;
+      }
+
+      .lightbox-content {
+        max-width: 85%;
+        max-height: 85vh;
+        border-radius: 10px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        transform: scale(0.9);
+        transition: transform 0.3s ease;
+      }
+
+      .lightbox.active .lightbox-content {
+        transform: scale(1);
+      }
+
+      .lightbox-close {
+        position: absolute;
+        top: 30px;
+        right: 40px;
+        color: var(--white);
+        font-size: 2.5rem;
+        cursor: pointer;
+        transition: var(--transition);
+      }
+
+      .lightbox-close:hover {
+        color: var(--gold);
+      }
+
+      /* --- ANIMATIONS --- */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* --- RESPONSIVE MEDIA QUERIES --- */
+      @media (max-width: 1024px) {
+        .hero-title {
+          font-size: 3.2rem;
+        }
+        #about {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .order-section-container {
+          grid-template-columns: 1fr;
+        }
+        .notice-card {
+          position: static;
+        }
+        .contact-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        section {
+          padding: 70px 20px;
+        }
+        .hamburger {
+          display: block;
+        }
+
+        .nav-menu {
+          position: fixed;
+          top: 0;
+          right: -100%;
+          width: 80%;
+          max-width: 400px;
+          height: 100vh;
+          background: var(--white);
+          flex-direction: column;
+          padding: 100px 40px;
+          box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
+          transition: 0.4s ease-in-out;
+        }
+
+        .nav-menu.active {
+          right: 0;
+        }
+        .nav-link {
+          color: var(--dark-text);
+          font-size: 1.1rem;
+        }
+        header:not(.scrolled) .hamburger {
+          color: var(--white);
+        }
+        .hamburger i {
+          font-size: 1.8rem;
+        }
+        .nav-menu.active ~ .hamburger i {
+          color: var(--dark-text);
+        }
+
+        .hero-title {
+          font-size: 2.8rem;
+        }
+        .hero-buttons {
+          flex-direction: column;
+          gap: 15px;
+          width: 100%;
+          max-width: 300px;
+          margin: 0 auto;
+        }
+        .form-grid {
+          grid-template-columns: 1fr;
+        }
+        .form-group.full-width {
+          grid-column: span 1;
+        }
+        .form-container {
+          padding: 30px 20px;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .about-badge {
+          right: 10px;
+          bottom: -10px;
+          padding: 15px;
+        }
+      }
+      #home {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh; /* Ensures the hero section takes up full screen height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container to contain and layer the video absolute elements */
+.video-bg-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1; /* Sits behind the hero-content */
+}
+
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Forces video to behave like a background-size: cover image */
+}
+
+/* A subtle dark tint overlay to make sure light text stays highly readable over any bright video frames */
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.4); /* Adjust opacity based on your video's brightness */
+}
+
+/* Ensure your content layout layers safely above the background structures */
+.hero-content {
+  position: relative;
+  z-index: 2; 
+}
+
+.hero-decor {
+  z-index: 1;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden; /* Stops elements from making the page scroll sideways */
+}
+
+#home {
+  position: relative;
+  overflow: hidden; /* Cuts off any video or decor clipping out on the right */
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Ensure the video container spans exactly across the viewport */
+.video-bg-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+    </style>
+  </head>
+  <body>
+    <!-- --- NAVIGATION --- -->
+    <header id="header">
+      <div class="nav-container">
+        <a href="#home" class="logo">Nik-Nak <span>Sweet Bakery</span></a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#categories" class="nav-link">Our Cakes</a></li>
+          <li><a href="#gallery" class="nav-link">Cake Gallery</a></li>
+          <li><a href="#custom-quote" class="nav-link">Custom Orders</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="menuToggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- --- HERO SECTION --- -->
+    <section id="home">
+        <div class="video-bg-container">
+          <video autoplay loop muted playsinline class="hero-video">
+            <source src="cakess.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-overlay"></div>
+        </div>
+      
+        <div class="hero-decor"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+          <h1 class="hero-title">
+            <span>You Name It. We Bake It.</span>
+            Crafting Unforgettable Custom Celebration Masterpieces
+          </h1>
+          <p class="hero-subtitle">
+            Creating luxury custom cakes beautifully tailored for birthdays,
+            weddings, baby showers, graduations, anniversaries, and every distinct
+            milestone.
+          </p>
+          <div class="hero-buttons">
+            <a href="#custom-quote" class="btn btn-gold">Request a Quote</a>
+            <a href="#gallery" class="btn btn-outline">View Our Cakes</a>
+          </div>
+        </div>
+      </section>
+
+    <!-- --- ABOUT US SECTION --- -->
+    <section id="about">
+      <div class="about-image-wrapper" data-aos="fade-right">
+        <img
+          src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=700&q=80"
+          alt="Baking with passion"
+          class="about-img"
+        />
+        <div class="about-badge">
+          <h3>100%</h3>
+          <p>Bespoke Designs</p>
+        </div>
+      </div>
+      <div class="about-content" data-aos="fade-left">
+        <h2>Crafting Sweet Memories</h2>
+        <p>
+          At Nik-Nak Sweet Bakery, every creation is uniquely handcrafted with
+          raw passion, intense creativity, and extreme attention to
+          architectural detail. We specialize in fully customized celebration
+          cakes built beautifully from scratch to match your exact vision and
+          elevate your special moments into unforgettable memories.
+        </p>
+        <a href="#custom-quote" class="btn btn-primary">Start Your Design</a>
+      </div>
+    </section>
+
+    <!-- --- FEATURED CATEGORIES --- -->
+    <section id="categories" style="background-color: #f6eefc">
+      <h2 class="section-title">Exquisite Masterpieces</h2>
+      <p class="section-subtitle">
+        Explore our most popular customized signature categories tailored
+        cleanly for any elegant milestone event.
+      </p>
+
+      <div class="categories-grid">
+        <!-- Card 1 -->
+        <div class="category-card" data-aos="fade-up">
+          <div class="category-img-container">
+            <img
+              src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=600&q=80"
+              alt="Birthday Cakes"
+              class="category-img"
+            />
+            <div class="category-overlay"></div>
+          </div>
+          <div class="category-info">
+            <h3>Birthday Cakes</h3>
+            <p>
+              Colorful, imaginative, and highly unique architectural cake builds
+              celebrating all ages beautifully.
+            </p>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="category-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="category-img-container">
+            <img
+              src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80"
+              alt="Wedding Cakes"
+              class="category-img"
+            />
+            <div class="category-overlay"></div>
+          </div>
+          <div class="category-info">
+            <h3>Wedding Cakes</h3>
+            <p>
+              Elegant, high-end multi-tier luxury wedding showstoppers crafted
+              completely with perfection.
+            </p>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="category-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="category-img-container">
+            <img
+              src="https://images.unsplash.com/photo-1519623286359-e9f3cbef015b?auto=format&fit=crop&w=600&q=80"
+              alt="Baby Shower Cakes"
+              class="category-img"
+            />
+            <div class="category-overlay"></div>
+          </div>
+          <div class="category-info">
+            <h3>Baby Shower Cakes</h3>
+            <p>
+              Enchanting, structural custom layouts welcoming your brand-new
+              bundles of joy beautifully.
+            </p>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div class="category-card" data-aos="fade-up">
+          <div class="category-img-container">
+            <img
+              src="https://images.unsplash.com/photo-1541119638723-c51cbe2262aa?auto=format&fit=crop&w=600&q=80"
+              alt="Graduation Cakes"
+              class="category-img"
+            />
+            <div class="category-overlay"></div>
+          </div>
+          <div class="category-info">
+            <h3>Graduation Cakes</h3>
+            <p>
+              Mark outstanding high-tier academic excellence with custom,
+              pristine honorary accents.
+            </p>
+          </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="category-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="category-img-container">
+            <img
+              src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=600&q=80"
+              alt="Anniversary Cakes"
+              class="category-img"
+            />
+            <div class="category-overlay"></div>
+          </div>
+          <div class="category-info">
+            <h3>Anniversary Cakes</h3>
+            <p>
+              Sophisticated, deep-love legacy visual representations made
+              strictly for monumental unions.
+            </p>
+          </div>
+        </div>
+        <!-- Card 6 -->
+        <div class="category-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="category-img-container">
+            <img
+              src="https://images.unsplash.com/photo-1562440499-64c9a111f713?auto=format&fit=crop&w=600&q=80"
+              alt="Corporate Cakes"
+              class="category-img"
+            />
+            <div class="category-overlay"></div>
+          </div>
+          <div class="category-info">
+            <h3>Corporate Cakes</h3>
+            <p>
+              Flawless company-branded statement cakes crafted intentionally for
+              corporate milestones.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- CAKE GALLERY --- -->
+    <section id="gallery">
+      <h2 class="section-title">Our Visual Portfolio</h2>
+      <p class="section-subtitle">
+        Browse our design stream. An ultra-modern collection of recent
+        handcrafted customized cake deliveries.
+      </p>
+
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">
+          All Masterpieces
+        </button>
+        <button class="filter-btn" data-filter="luxury">Luxury Tiered</button>
+        <button class="filter-btn" data-filter="novelty">
+          Creative Novelty
+        </button>
+        <button class="filter-btn" data-filter="minimalist">
+          Modern Minimalist
+        </button>
+      </div>
+
+      <div class="gallery-masonry">
+        <div class="gallery-item" data-category="luxury" data-aos="zoom-in">
+          <img
+            src="https://images.unsplash.com/photo-1535141192574-5d4897c13636?auto=format&fit=crop&w=500&q=80"
+            alt="Luxury Cake 1"
+          />
+          <div class="gallery-item-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="novelty" data-aos="zoom-in">
+          <img
+            src="https://images.unsplash.com/photo-1557925923-cd4648e21187?auto=format&fit=crop&w=500&q=80"
+            alt="Novelty Cake 1"
+          />
+          <div class="gallery-item-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="minimalist" data-aos="zoom-in">
+          <img
+            src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=500&q=80"
+            alt="Minimalist Cake 1"
+          />
+          <div class="gallery-item-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="luxury" data-aos="zoom-in">
+          <img
+            src="https://images.unsplash.com/photo-1516685018646-549198525c1b?auto=format&fit=crop&w=500&q=80"
+            alt="Luxury Cake 2"
+          />
+          <div class="gallery-item-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="minimalist" data-aos="zoom-in">
+          <img
+            src="https://images.unsplash.com/photo-1542826438-bd32f43d626f?auto=format&fit=crop&w=500&q=80"
+            alt="Minimalist Cake 2"
+          />
+          <div class="gallery-item-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-category="novelty" data-aos="zoom-in">
+          <img
+            src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=500&q=80"
+            alt="Novelty Cake 2"
+          />
+          <div class="gallery-item-overlay">
+            <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- WHY CHOOSE US --- -->
+    <section id="why-choose-us" style="background-color: var(--white)">
+      <h2 class="section-title">Uncompromising Standards</h2>
+      <p class="section-subtitle">
+        Why elite clients choose Nik-Nak Sweet Bakery to centerpieces their
+        special celebrations.
+      </p>
+
+      <div class="features-grid">
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h3>Fully Customized</h3>
+          <p>
+            Every cake is an absolute blank canvas exclusively engineered around
+            your thematic requirements.
+          </p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-wheat-awn"></i>
+          </div>
+          <h3>Premium Ingredients</h3>
+          <p>
+            We source ultra-premium components strictly ensuring remarkable
+            internal texture profiles.
+          </p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon-box"><i class="fa-solid fa-gem"></i></div>
+          <h3>Attention to Detail</h3>
+          <p>
+            Flawless external decoration layers built by expert pastry
+            structural artists.
+          </p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon-box">
+            <i class="fa-solid fa-truck-ramp-box"></i>
+          </div>
+          <h3>Reliable Logistics</h3>
+          <p>
+            Exceptional client communication paired with safe, precision
+            scheduled transit delivery windows.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- CUSTOM ORDER FORM & INFO --- -->
+    <section
+      id="custom-quote"
+      style="background: linear-gradient(135deg, #fcf8ff 0%, #f3e8fc 100%)"
+    >
+      <div class="order-section-container">
+        <!-- Glass Notice Card -->
+        <div class="notice-card" data-aos="fade-right">
+          <h3><i class="fa-solid fa-circle-info"></i> Important Information</h3>
+          <p>
+            Thank you for choosing Nik-Nak Sweet Bakery. To protect the premium
+            quality of our creations, please read our structural quotation
+            policy:
+          </p>
+          <p>
+            <strong
+              >We offer 100% customized cakes built uniquely to request. Because
+              every build varies intricately in size, internal flavor profiling,
+              structure, and artistic difficulty, we do NOT maintain general
+              fixed price matrices.</strong
+            >
+          </p>
+          <p>
+            To acquire an accurate, personalized configuration summary pricing,
+            please provide:
+          </p>
+          <ul class="notice-list">
+            <li>Type of celebratory event & definitive target date</li>
+            <li>Accurate final guest headcount requirements</li>
+            <li>Desired scaling sizing & preferred flavour options</li>
+            <li>Detailed thematic references & inspiration images</li>
+          </ul>
+        </div>
+
+        <!-- Custom Form Wrapper -->
+        <div class="form-container" data-aos="fade-left">
+          <div class="order-form">
+            <h3>Get Your Personalized Cake Quote</h3>
+            <form id="bakeryQuoteForm">
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="fullName">Full Name</label>
+                  <input
+                    type="text"
+                    id="fullName"
+                    placeholder="e.g. Jane Smith"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Contact Number</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    placeholder="e.g. 082 123 4567"
+                    required
+                  />
+                </div>
+                <div class="form-group full-width">
+                  <label for="email">Email Address</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="e.g. jane@domain.com"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="eventDate">Event Date</label>
+                  <input type="date" id="eventDate" required />
+                </div>
+                <div class="form-group">
+                  <label for="occasion">Occasion Type</label>
+                  <select id="occasion" required>
+                    <option value="" disabled selected>
+                      Select occasion...
+                    </option>
+                    <option value="birthday">Birthday Celebration</option>
+                    <option value="wedding">Wedding Ceremony</option>
+                    <option value="babyshower">Baby Shower</option>
+                    <option value="graduation">Graduation Milestone</option>
+                    <option value="anniversary">Anniversary Event</option>
+                    <option value="corporate">Corporate Function</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="guests">Number of Guests</label>
+                  <input
+                    type="number"
+                    id="guests"
+                    min="1"
+                    placeholder="e.g. 50"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="size">Preferred Cake Size</label>
+                  <select id="size" required>
+                    <option value="" disabled selected>
+                      Select estimated sizing...
+                    </option>
+                    <option value="single">Standard Single Tier</option>
+                    <option value="2tier">Grand 2-Tier Setup</option>
+                    <option value="3tier">Premium 3-Tier Masterpiece</option>
+                    <option value="custom">Custom Scale Profile</option>
+                  </select>
+                </div>
+                <div class="form-group full-width">
+                  <label for="flavor">Preferred Cake Flavor</label>
+                  <input
+                    type="text"
+                    id="flavor"
+                    placeholder="e.g. Velvet Vanilla Bean, Deep Chocolate Ganache"
+                    required
+                  />
+                </div>
+                <div class="form-group full-width">
+                  <label>Upload Inspiration Image</label>
+                  <div class="file-upload-wrapper">
+                    <i
+                      class="fa-solid fa-cloud-arrow-up"
+                      style="
+                        font-size: 2rem;
+                        color: var(--primary-purple);
+                        margin-bottom: 10px;
+                        display: block;
+                      "
+                    ></i>
+                    <span>Drag reference files here or click to select</span>
+                    <input type="file" id="inspirationImg" accept="image/*" />
+                  </div>
+                </div>
+                <div class="form-group full-width">
+                  <label for="requirements">Additional Requirements</label>
+                  <textarea
+                    id="requirements"
+                    rows="4"
+                    placeholder="Describe your dream theme, color scheme, or any specific allergies/dietary requests..."
+                  ></textarea>
+                </div>
+                <div class="form-group full-width">
+                  <button
+                    type="submit"
+                    class="btn btn-primary"
+                    style="border-radius: 12px; margin-top: 10px"
+                  >
+                    Submit Allocation Quote Request
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- TESTIMONIALS --- -->
+    <section id="testimonials">
+      <h2 class="section-title">Client Love</h2>
+      <p class="section-subtitle">
+        Real feedback from individuals who trusted us to anchor their high-end
+        landmark moments.
+      </p>
+
+      <div class="testimonials-container">
+        <div class="testimonial-card active">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+            ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+            ><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "The celebration cake completely blew past our expectations and
+            tasted absolutely divine! Every guest wouldn't stop asking about
+            it."
+          </p>
+          <p class="testimonial-author">— Lerato M.</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+            ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+            ><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "Pristine, premium structural service from step one through
+            execution. Absolute masters of fine artistic cake craftsmanship."
+          </p>
+          <p class="testimonial-author">— Devon S.</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+            ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+            ><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">
+            "Brought exactly what I envisioned for my daughter's themed birthday
+            setup perfectly to life. Incredible artistic execution!"
+          </p>
+          <p class="testimonial-author">— Chloe N.</p>
+        </div>
+
+        <div class="slider-dots">
+          <div class="dot active" onclick="currentSlide(0)"></div>
+          <div class="dot" onclick="currentSlide(1)"></div>
+          <div class="dot" onclick="currentSlide(2)"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- FAQ SECTION --- -->
+    <section id="faq" style="background-color: #f6eefc">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">
+        Clear and instant answers regarding our custom artisanal baking
+        pipelines.
+      </p>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Do you have a fixed price list?</h3>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-content">
+            <p>
+              No. Every cake built inside Nik-Nak Sweet Bakery is a completely
+              custom individual architectural build. Pricing is scaled purely on
+              sizing, design choices, internal flavour metrics, and physical
+              detail complexities.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>How far in advance should I book an order?</h3>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-content">
+            <p>
+              We require bookings at minimum 1–2 weeks in advance of target
+              production dates. Highly complex custom builds or luxury wedding
+              orders may require earlier timeline allocations to guarantee
+              calendar security.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Can I send my own custom inspiration photos?</h3>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-content">
+            <p>
+              Absolutely! We highly encourage clients to submit external
+              references, mood boards, or style charts to provide our design
+              masters an accurate framework of your design aesthetics.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-header">
+            <h3>Do you offer delivery across locations?</h3>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-content">
+            <p>
+              Yes, secure, temperature-controlled delivery options are readily
+              available. Total delivery metrics vary dynamically depending
+              entirely on final delivery address locations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- CONTACT SECTION --- -->
+    <section id="contact">
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="section-subtitle">
+        Ready to design your showcase centerpieces? Get in touch with our team
+        instantly.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-info-panel" data-aos="fade-right">
+          <div class="contact-details">
+            <div class="contact-method">
+              <div class="contact-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div>
+                <strong>WhatsApp Instant</strong>
+                <a href="https://wa.me/27821234567" target="_blank"
+                  >Chat with a Designer</a
+                >
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <strong>Call Direct</strong>
+                <a href="tel:+27821234567">+27 82 123 4567</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <strong>Email Desk</strong>
+                <a href="mailto:orders@niknaksweetbakery.co.za"
+                  >orders@niknaksweetbakery.co.za</a
+                >
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <strong>Business Hours</strong>
+                <p>Mon - Sat: 08:00 - 17:00 | Sun: Closed</p>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="https://wa.me/27821234567"
+            class="btn whatsapp-btn-large"
+            target="_blank"
+          >
+            <i
+              class="fa-brands fa-whatsapp"
+              style="margin-right: 10px; font-size: 1.3rem"
+            ></i>
+            Message Us via WhatsApp
+          </a>
+        </div>
+
+        <div class="form-container" data-aos="fade-left">
+          <form id="contactGeneralForm">
+            <h3
+              style="
+                color: var(--primary-purple);
+                font-size: 1.5rem;
+                margin-bottom: 25px;
+                font-family: var(--font-serif);
+              "
+            >
+              Send General Message
+            </h3>
+            <div style="display: flex; flex-direction: column; gap: 20px">
+              <div class="form-group">
+                <label>Name</label>
+                <input type="text" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="Your Email" required />
+              </div>
+              <div class="form-group">
+                <label>Message</label>
+                <textarea
+                  rows="4"
+                  placeholder="How can we assist you today?"
+                  required
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn-primary"
+                style="border-radius: 12px"
+              >
+                Send Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- --- FOOTER --- -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2>Nik-Nak <span>Sweet Bakery</span></h2>
+          <p>
+            "You Name It. We Bake It." Crafting ultra-premium bespoke cake
+            installations for life's core celebratory milestones.
+          </p>
+          <div class="social-icons">
+            <a href="#" class="social-icon"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#" class="social-icon"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#categories">Our Cakes</a></li>
+            <li><a href="#gallery">Visual Portfolio</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#custom-quote">Custom Quotes</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact Desk</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Nik-Nak Sweet Bakery &copy; 2026. All Rights Reserved.</p>
+        <p>Designed with Luxury Bakery Standards</p>
+      </div>
+    </footer>
+
+    <!-- --- LIGHTBOX ELEMENT --- -->
+    <div class="lightbox" id="galleryLightbox">
+      <span class="lightbox-close" id="lightboxClose">&times;</span>
+      <img
+        class="lightbox-content"
+        id="lightboxImg"
+        src=""
+        alt="Enlarged cake view"
+      />
+    </div>
+
+    <!-- --- CORE INTERACTIVE SCRIPTS --- -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+      // Initialize Scroll Animations
+      AOS.init({
+        duration: 800,
+        easing: "ease-in-out",
+        once: true,
+      });
+
+      // Sticky Navigation Controller
+      window.addEventListener("scroll", () => {
+        const header = document.getElementById("header");
+        if (window.scrollY > 50) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      // Mobile Menu Drawer Controls
+      const menuToggle = document.getElementById("menuToggle");
+      const navMenu = document.getElementById("navMenu");
+
+      menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+        const icon = menuToggle.querySelector("i");
+        if (navMenu.classList.contains("active")) {
+          icon.className = "fa-solid fa-xmark";
+        } else {
+          icon.className = "fa-solid fa-bars";
+        }
+      });
+
+      // Close Mobile Nav on Link Click
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          navMenu.classList.remove("active");
+          menuToggle.querySelector("i").className = "fa-solid fa-bars";
+        });
+      });
+
+      // Gallery Masonry Filtering Logic
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const galleryItems = document.querySelectorAll(".gallery-item");
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterButtons.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+
+          const filterValue = btn.getAttribute("data-filter");
+
+          galleryItems.forEach((item) => {
+            if (
+              filterValue === "all" ||
+              item.getAttribute("data-category") === filterValue
+            ) {
+              item.style.display = "block";
+            } else {
+              item.style.display = "none";
+            }
+          });
+        });
+      });
+
+      // Lightbox Gallery Feature
+      const lightbox = document.getElementById("galleryLightbox");
+      const lightboxImg = document.getElementById("lightboxImg");
+      const lightboxClose = document.getElementById("lightboxClose");
+
+      galleryItems.forEach((item) => {
+        item.addEventListener("click", () => {
+          const imgTarget = item.querySelector("img").src;
+          lightboxImg.src = imgTarget;
+          lightbox.classList.add("active");
+        });
+      });
+
+      lightboxClose.addEventListener("click", () => {
+        lightbox.classList.remove("active");
+      });
+
+      lightbox.addEventListener("click", (e) => {
+        if (e.target !== lightboxImg && e.target !== lightboxClose) {
+          lightbox.classList.remove("active");
+        }
+      });
+
+      // Testimonials Automated Slider Engine
+      let currentIdx = 0;
+      const slides = document.querySelectorAll(".testimonial-card");
+      const dots = document.querySelectorAll(".dot");
+
+      function showSlide(index) {
+        slides.forEach((slide) => slide.classList.remove("active"));
+        dots.forEach((dot) => dot.classList.remove("active"));
+
+        slides[index].classList.add("active");
+        dots[index].classList.add("active");
+      }
+
+      function nextSlide() {
+        currentIdx = (currentIdx + 1) % slides.length;
+        showSlide(currentIdx);
+      }
+
+      function currentSlide(index) {
+        currentIdx = index;
+        showSlide(currentIdx);
+      }
+
+      // Loop Slider every 5 seconds
+      setInterval(nextSlide, 5000);
+
+      // Accordion FAQ Mechanics
+      const faqHeaders = document.querySelectorAll(".faq-header");
+
+      faqHeaders.forEach((header) => {
+        header.addEventListener("click", () => {
+          const item = header.parentElement;
+          const content = item.querySelector(".faq-content");
+
+          if (item.classList.contains("open")) {
+            content.style.maxHeight = null;
+            item.classList.remove("open");
+          } else {
+            // Close other items first
+            document.querySelectorAll(".faq-item").forEach((i) => {
+              i.classList.remove("open");
+              i.querySelector(".faq-content").style.maxHeight = null;
+            });
+
+            item.classList.add("open");
+            content.style.maxHeight = content.scrollHeight + "px";
+          }
+        });
+      });
+
+      // Elegant Submission Handling Simulation
+      document
+        .getElementById("bakeryQuoteForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert(
+            "Thank you for choosing Nik-Nak Sweet Bakery! Our custom architecture design desk will generate your personalized custom quote and get back to you within 24-48 business hours."
+          );
+          this.reset();
+        });
+    </script>
+  </body>
+</html>
